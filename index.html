@@ -45,8 +45,9 @@ h1{margin:.9rem 1rem .15rem;text-align:center;font-size:1.7rem;font-weight:800;l
 .canale--primo:hover{background:var(--petrolio-scuro)}
 .canale--primo .icona{background:#fff;color:var(--petrolio)}
 .canale--primo .valore{color:#dcefef;font-size:.95rem}
+.azioni{display:grid;gap:.65rem;margin:0 1.1rem 1.4rem}
 .rubrica{
-  display:block;margin:0 1.1rem 1.4rem;padding:.85rem;text-align:center;border-radius:1rem;
+  display:block;padding:.85rem;text-align:center;border-radius:1rem;
   border:1.5px solid var(--petrolio);color:var(--petrolio);font-weight:700;transition:background-color .15s,color .15s;
 }
 .rubrica:hover{background:var(--petrolio);color:#fff}
@@ -81,7 +82,10 @@ a:focus-visible{outline:3px solid var(--inchiostro);outline-offset:3px}
     </a>
   </nav>
 
-  <a class="rubrica" href="antonello-pizzolante.vcf" download="Antonello-Pizzolante.vcf">Salva in rubrica</a>
+  <div class="azioni">
+    <a class="rubrica" href="antonello-pizzolante.vcf" download="Antonello-Pizzolante.vcf">Salva in rubrica</a>
+    <a class="rubrica" href="https://pass.walletwallet.dev/p/713b5130-eb72-4463-a52f-c9cf6cbae9f6">Aggiungi il bigliettino al Wallet</a>
+  </div>
 </main>
 </body>
 </html>
